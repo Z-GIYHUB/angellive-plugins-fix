@@ -1,8 +1,9 @@
 # Angel Live 抖音收藏状态修复版
 
 基于 [MoYuM/angellive-plugins](https://github.com/MoYuM/angellive-plugins) 的兼容修复源。
-抖音插件 `1.0.1` 将房间列表、搜索和收藏刷新返回的 `liveState`
+抖音插件 `1.0.2` 将房间列表、搜索和收藏刷新返回的 `liveState`
 转换为 Angel Live `LiveModel` 识别的 `1`/`0`，修复开播收藏被归入“未知状态”并无法点入的问题。
+同时将 tvOS 的 `playableLiveStates` 点入门槛修正为 `1`。
 插件内部的播放判断、取流、登录和弹幕逻辑未改动。
 
 ## 修复源地址
