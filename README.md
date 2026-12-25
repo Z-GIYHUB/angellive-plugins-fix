@@ -1,22 +1,21 @@
-# Angel Live 抖音收藏状态修复版
+# Angel Live 抖音插件兼容修复版
 
 基于 [MoYuM/angellive-plugins](https://github.com/MoYuM/angellive-plugins) 的兼容修复源。
-抖音插件 `1.0.2` 将房间列表、搜索和收藏刷新返回的 `liveState`
+
+`1.0.3` 兼容新版 Angel Live 的登录验证，修复已填写登录信息仍提示缺少 `sessionid` 的问题。保留旧版验证方式和 tvOS 收藏修复。观看直播无需登录，按主播昵称搜索需要登录。
+
+`1.0.2` 将房间列表、搜索和收藏刷新返回的 `liveState`
 转换为 Angel Live `LiveModel` 识别的 `1`/`0`，修复开播收藏被归入“未知状态”并无法点入的问题。
 同时将 tvOS 的 `playableLiveStates` 点入门槛修正为 `1`。
-插件内部的播放判断、取流、登录和弹幕逻辑未改动。
+本次更新不改变播放、取流或弹幕逻辑。
 
 ## 修复源地址
 
 ```
-https://ghfast.top/https://raw.githubusercontent.com/Z-GIYHUB/angellive-plugins-fix/main/plugins.json
-```
-
-有稳定代理时也可使用：
-
-```
 https://raw.githubusercontent.com/Z-GIYHUB/angellive-plugins-fix/main/plugins.json
 ```
+
+在 Apple TV 上首次安装 Angel Live 2.4.0 时，打开「配置」，把上述完整链接填入「输入地址」，点「添加」后选择「抖音直播」安装。已添加此源的用户可在「设置 → 插件管理」中检查更新，无需卸载。
 
 ## 上游说明
 
@@ -25,22 +24,17 @@ https://raw.githubusercontent.com/Z-GIYHUB/angellive-plugins-fix/main/plugins.js
 官方插件源 (`live-parse.vercel.app` / `pcccccc/LiveParse`) 已失效，这是按 AngelLive 插件协议
 （沙盒 JS 插件，manifest.json + entry 脚本）自建的替代源。
 
-## 使用方法
+## 备用地址
 
-在 AngelLive App 的「插件源管理」里添加（`raw.githubusercontent.com` 国内直连基本不通，
-用 `ghfast.top` 镜像前缀，和原项目 keys.json 用的是同一个套路）：
+若无法连接 GitHub，可尝试以下第三方镜像。镜像可能延迟同步。
 
 ```
 https://ghfast.top/https://raw.githubusercontent.com/Z-GIYHUB/angellive-plugins-fix/main/plugins.json
 ```
 
-如果本机有稳定代理/VPN，也可以直接用无镜像前缀的原始地址：
+## 上游目录结构与验证方法
 
-```
-https://raw.githubusercontent.com/Z-GIYHUB/angellive-plugins-fix/main/plugins.json
-```
-
-## 目录结构
+以下源码目录与脚本位于[上游仓库](https://github.com/MoYuM/angellive-plugins)。本仓库提供订阅索引及抖音插件安装包。
 
 - `plugins.json` — 插件索引
 - `plugins/<pluginId>/` — 各插件源码（manifest.json + entry 脚本）

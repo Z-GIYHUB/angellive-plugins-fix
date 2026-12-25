@@ -1,6 +1,6 @@
 {
   "apiVersion": 1,
-  "generatedAt": "2026-09-03T15:23:32Z",
+  "generatedAt": "2026-12-25T14:01:06Z",
   "plugins": [
     {
       "pluginId": "douyu",
@@ -24,16 +24,17 @@
     },
     {
       "pluginId": "douyin",
-      "version": "1.0.2",
-      "sha256": "43c4b4d57be0c8664cc9d520a57fa488b3ff5edca1545da94c90e28627bb2d5c",
+      "version": "1.0.3",
+      "sha256": "2c7ff8a97e6288c3f0928b455a30d81417cd8cc34f351b1c18b56def0f25ec85",
       "zipURLs": [
-        "https://ghfast.top/https://raw.githubusercontent.com/Z-GIYHUB/angellive-plugins-fix/main/dist/douyin-1.0.2.zip",
-        "https://raw.githubusercontent.com/Z-GIYHUB/angellive-plugins-fix/main/dist/douyin-1.0.2.zip"
+        "https://raw.githubusercontent.com/Z-GIYHUB/angellive-plugins-fix/main/dist/douyin-1.0.3.zip",
+        "https://ghfast.top/https://raw.githubusercontent.com/Z-GIYHUB/angellive-plugins-fix/main/dist/douyin-1.0.3.zip"
       ],
       "platform": "douyin",
       "platformName": "抖音直播",
       "platformDescription": "抖音直播平台（自建插件，浏览/播放/弹幕无需登录；搜索需登录）",
       "changelog": [
+        "1.0.3：兼容 Angel Live 新版登录验证，修复已填写 Cookie 仍提示缺少 sessionid 的问题，保留旧版兼容和电视收藏修复",
         "1.0.2：修复 tvOS 收藏卡片已显示正常但仍无法点入的状态门槛兼容问题",
         "1.0.1：修复 Angel Live 收藏页将抖音直播状态显示为“未知状态”并无法点入的兼容问题",
         "1.0.0：初始版本：分类、房间列表、播放、弹幕、分享链接解析；关键词搜索需登录抖音账号，未登录时可直接输入房间号或粘贴直播间链接"
